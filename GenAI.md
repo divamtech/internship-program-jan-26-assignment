@@ -1,3 +1,16 @@
+<div align="center">
+
+### 👤 Submitted by: **Nithin N**
+
+> ⚠️ **Note:** My primary GitHub account is **[Nithin9585](https://github.com/Nithin9585)** — due to login issues, this submission is made from a secondary account.
+> To verify my profile, projects, and work history, please visit:
+>
+> ## 🔗 [github.com/Nithin9585](https://github.com/Nithin9585)
+
+</div>
+
+---
+
 # GenAI Assignment:
 
 **Evaluation Criteria**
@@ -26,7 +39,7 @@ No code required. We want a **clear, practical proposal** with architecture and 
 
 ### Your Solution for problem 1:
 
-You need to put your solution here.
+[**> Click here to view the Architectural Proposal (Solution_1_Video_Notes.md)**](./Solution_1_Video_Notes.md)
 
 ## Problem 2: **Zero-Shot Prompt to generate 3 LinkedIn Post**
 
@@ -36,7 +49,7 @@ Design a **single zero-shot prompt** that takes a user’s persona configuration
 
 ### Your Solution for problem 2:
 
-You need to put your solution here.
+[**> Click here to view the Prompt Design (Solution_2_LinkedIn.md)**](./Solution_2_LinkedIn.md)
 
 ## Problem 3: **Smart DOCX Template → Bulk DOCX/PDF Generator (Proposal + Prompt)**
 
@@ -45,7 +58,7 @@ Users have many Word documents that act like templates (offer letters, certifica
 We want a system that:
 
 1. Converts an uploaded **DOCX** into a reusable **template** by identifying editable fields.
-2. Supports **single generation** (form-fill → DOCX/PDF download).
+2. Supports **single generation** (form-fill → DOCX/PDF output).
 3. Supports **bulk generation** via **Excel/Google Sheet** rows.
 
 ### **Task (No coding)**
@@ -54,7 +67,7 @@ Submit a **proposal** for building this system using GenAI (OpenAI/Gemini) for �
 
 ### Your Solution for problem 3:
 
-You need to put your solution here.
+[**> Click here to view the Template Engine Proposal (Solution_3_Doc_Template.md)**](./Solution_3_Doc_Template.md)
 
 ## Problem 4: Architecture Proposal for 5-Min Character Video Series Generator
 
@@ -66,4 +79,4 @@ Create a **small, clear architecture proposal** (no code, no prompts) describing
 
 ### Your Solution for problem 4:
 
-You need to put your solution here.
+[**> Click here to view the Character Video Architecture (Solution_4_Character_Video.md)**](./Solution_4_Character_Video.md)
